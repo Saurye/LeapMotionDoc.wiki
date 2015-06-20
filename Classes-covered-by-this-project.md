@@ -1,0 +1,13 @@
+The classes Covered by this project from the Leap Motion java API are:
+* Arm
+* Bone
+* CircleGesture
+* Config
+* Controller
+* Device
+* DeviceList
+* Finger
+* FingerList
+* Frame
+
+All other classes are currently under construction :)
