@@ -27,4 +27,7 @@ However, when referring to a class, method or field inside it's own documentatio
 12. If there's an image in the Leap Motion API documentation site, download it to the "images" folder, and add a link to it like this: `<img src="<image_path>\images\<image_name>.png"/>`. (See example in the `CircleGesture` class documentation)
 <br>
 13. If there's a table in the Leap Motion API documentation site, copy it's source to the javadoc, and strip it from style and formatting. (See example in the `CircleGesture` class documentation)
-14. If there are code lines in the Leap Motion API documentation site, copy it to the javadoc, and surround it with: `<blockquote><pre> code </pre></blockquote>`.
+14. If there are code lines in the Leap Motion API documentation site, copy it to the javadoc, and surround it with: <br>
+`<blockquote><pre>`<br>
+`code`<br>
+`</pre></blockquote>`
