@@ -28,4 +28,4 @@ The classes Covered by this project from the Leap Motion java API are:
 * Tool
 * ToolList
 
-Which means, alldocumented classes but TrackedQuad, Vector. These classes are currently under construction :)
+Which means, all documented classes but TrackedQuad, Vector. These classes are currently under construction :)
