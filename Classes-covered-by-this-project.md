@@ -13,5 +13,9 @@ The classes Covered by this project from the Leap Motion java API are:
 * GestureList
 * Hand
 * HandList
+* Image
+* ImageList
+* InteractionBox
+* KeyTapGesture
 
 All other classes are currently under construction :)
