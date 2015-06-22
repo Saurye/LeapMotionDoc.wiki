@@ -17,5 +17,15 @@ The classes Covered by this project from the Leap Motion java API are:
 * ImageList
 * InteractionBox
 * KeyTapGesture
+* Listener
+* Mask
+* MaskList
+* Matrix
+* Pointable
+* PointableList
+* ScreenTapGesture
+* SwipeGesture
+* Tool
+* ToolList
 
-All other classes are currently under construction :)
+Which means, alldocumented classes but TrackedQuad, Vector. These classes are currently under construction :)
