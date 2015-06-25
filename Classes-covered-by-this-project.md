@@ -1,4 +1,4 @@
-The classes Covered by this project from the Leap Motion java API are:
+The classes Covered by this project are all the classes that are documented in the [Leap Motion Java API](https://developer.leapmotion.com/documentation/java/api/Leap_Classes.html):
 * Arm
 * Bone
 * CircleGesture
@@ -27,5 +27,5 @@ The classes Covered by this project from the Leap Motion java API are:
 * SwipeGesture
 * Tool
 * ToolList
-
-Which means, all documented classes but TrackedQuad, Vector. These classes are currently under construction :)
+* TrackedQuad
+* Vector
